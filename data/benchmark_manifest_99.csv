@@ -1,0 +1,100 @@
+pdf_name,pdf_present_in_original_workspace,audited_gold_count,prediction_count_main_workflow,ground_truth_text
+Ahmed.pdf,1,13,13,Amazon Basin; Xingu; Purus; Jutai; Ituí; Curuca; Putumayo; Nanay; Huallaga; Ucayali; Beni; Mamoré; Madre de Díos
+Alessandrino.pdf,1,3,1,"Ferrara Province, Gualdo,  Bando"
+Ardizzone.pdf,1,5,3,"Liguria (Italy); Capriolo and Corte mountain; Argentina valley, Molini di Triora village. The Frontè Mount"
+Arriagada.pdf,1,3,8,"Illapel Plutonic Complex,Maipo Orocline,Jurassic Intrusives"
+Auzemery.pdf,1,1,2,Alps
+Balestro.pdf,1,2,3,Western Alps; Monviso
+Bandopadhyay.pdf,1,5,5,"Andaman & Great Nicobar Islands, West Burma, Sumatra, Sundaland"
+Bassoo.pdf,1,1,8,"Mason, Texas"
+Bazzi.pdf,1,1,3,Australia
+Berner.pdf,1,0,0,sem localizações
+Biass.pdf,1,3,2,"Canary Islands, La Palma, Corazoncillo in Las Manchas"
+Blackburn.pdf,1,2,1,"Yosemite National Park, California,Lyell Canyon"
+Bock.pdf,1,1,3,"Guérande, France"
+Bortnikovaa.pdf,1,3,2,"Komsomolsk, Kemerovo, Russia, Berikul"
+Bos.pdf,1,1,6,"Winterswijk, Netherlands"
+Bouzari.pdf,1,5,1,"British Columbia, Canada; Highland Valley; Mount Polley; Endako, Huckleberry"
+Brown.pdf,1,4,1,"Las Cañadas, Tenerife, Canarias, Montana Blanca"
+Bruand.pdf,1,2,2,"Rogart,  Northern Highlands, Scotland, strontian"
+Bubeck.pdf,1,3,1,"Forme, Province of L'Aquila, Italy, Magnola"
+Candeiro.pdf,1,2,3,"São Marcos Bay, Maranhão, Brazil; Coast of Paraíba, Pernambuco, Alagoas, and Sergipe"
+Clouard.pdf,1,3,3,"Lesser Antilles, Caribbean, La palma"
+Corradetti.pdf,1,1,3,Central Al-Hajar Mountains; Oman
+Creixell.pdf,1,2,13,"Punta Colorada, Cachiyuyo, Chile"
+Cronier.pdf,1,1,0,"Étrochey, France"
+Davis.pdf,1,0,1,sem localizações (é sobre Marte!)
+Deurer.pdf,1,1,1,Hannover (zona a 30 km a NE)
+Drymoni.pdf,1,8,7,"Santorini, Fouque, Daphne, Smith, Reck, Niki, Liastsikas,  Greece"
+Ellis.pdf,1,2,2,"Mauna Loa, Hawai'i, Kilauea"
+Erpul.pdf,1,0,1,sem localizações
+Fagereng.pdf,1,2,2,New zealand (ao largo da costa a NE)
+Falasconi.pdf,1,4,6,"Vesuvio, Naples, Otaly"
+Fan.pdf,1,3,7,"Anshan, Benxi, China"
+Fassbender.pdf,1,22,22,Estudo mundial
+Fischer.pdf,1,4,2,"Reykjanes, Iceland, Litli, Fagradalsfjall"
+Frassi.pdf,1,6,6,"Araç, Daday, Boyali, Turkey, Central Pontides"
+Fulton.pdf,1,1,1,Japan (ao largo da costa NE)
+Gaunt.pdf,1,1,1,"El Reventador volcano, Ecuador"
+Gliwa.pdf,1,1,1,NW Iran
+Gray.pdf,1,2,3,"Lake Ballinger, Washington, USA"
+Groh.pdf,1,0,11,sem localizações
+Guarino.pdf,1,4,4,"Monte Carmelo, Coromandel, Minas Gerais, Brazil, Tres Ranchos, Sao Francisco, Osvaldo"
+Harris.pdf,1,2,1,"Marapi volcano, Sumatra, Indonesia"
+Heinrich.pdf,1,0,2,sem localizações
+Herrera.pdf,1,1,2,norte do chile
+Howe.pdf,1,2,2,"Labrador Sea, Bermuda Rise"
+Innocenzi.pdf,1,7,5,"Uganda / Democratic Republic of Congo, Toro Ankole, Virgunga, Fort Portal, Bunyaruguru, Katwe-kikorongo"
+Ji.pdf,1,4,3,"Zhu Hai / Shen Zhen, China, Pearl River, Xijian River"
+Jia.pdf,1,0,0,sem localizações (amostras de coleções)
+Jin.pdf,1,0,11,sem localizações
+Jones.pdf,1,0,6,sem localizações
+Keeble.pdf,1,1,3,"Victoria State (eastern), Australia"
+Kim.pdf,1,2,7,"Uijeongbu / Pocheon, Korea"
+Lacassie.pdf,1,2,6,"Madre de Dios Island, Chile"
+Li.pdf,1,2,2,"Tiber, south China"
+Liang.pdf,1,0,1,sem localizações
+Liu.pdf,1,0,1,sem localizações
+Long.pdf,1,2,5,"Aberdeenshire, Scotland, Rhynie"
+Lutz.pdf,1,1,5,"Death Valley, USA"
+Ma.pdf,1,3,7,"Habuqier / Wayao, China, Laurentia"
+Maloney.pdf,1,2,1,"Avalon, Newfoundland, Canada, La Manche"
+Normandeau.pdf,1,2,2,"Atlântico norte, a leste da costa do Canadá, Laurentian Fan"
+Nugraha.pdf,1,2,1,"Costa NW da australia, Gorgon slide"
+Oravecz.pdf,1,2,1,"Mediterranean, Pannonian Basin"
+Palmer.pdf,1,2,5,"Montserrat / Guadeloupe, Caribbean Sea"
+Perera.pdf,1,2,3,"Dumfries / Girvan, Scotland, Hawkwood Burn"
+Petrescu.pdf,1,3,5,"East Europe, Ukranian Shield"
+Phillips.pdf,1,2,3,"Max, North Dakota, "
+Pisello.pdf,1,1,5,"Santorini, Greece"
+Pittau.pdf,1,5,9,"Fontanelice / Sassoleone / San Clemente, Bologna, Italy, Sillaro River basin, Northern Apennines"
+Plouffe.pdf,1,2,1,"Mount Polley, Cariboo, British Columbia, Canada, Woodjam, Gibraltar"
+Qian.pdf,1,1,4,Bismark Sea
+Qu.pdf,1,0,0,sem localizações (amostras de coleções)
+Reid.pdf,1,3,2,"Tanami Desert; Gawler Craton, southern Yilgarn Craton, oberon prospect"
+Rice.pdf,1,2,2,"Curraghinalt, Omagh, Northern Ireland"
+Roback.pdf,1,3,3,"Gorkha, Nepal, Himalaya"
+Schiettecatte.pdf,1,1,3,"Maarkedal (50°46′29′′ N, 3°35′11′′ E), Belgium"
+Schweickert.pdf,1,2,2,"Lake Tahoe, USA"
+Shao.pdf,1,1,1,"Lishui District, Nanjing City, Jiangsu Province of China"
+Sherifa.pdf,1,2,5,"Qena / Asyut, Egypt, Eastern Desert"
+Shillito.pdf,1,2,6,"Kalbarri, Australia, Tumblagooda Sandstone"
+Siachoque.pdf,1,3,6,"Ibague / Neiva / Mocoa, Colombia"
+Silva.pdf,1,6,2,"Broa,Barra Bonita, Salto Grande,Itupararanga, Igaratá,Atibainha, Rio Grande (Billings Complex)"
+Skoglund.pdf,1,2,6," Grønli-Seter cave system, Rovassdalen"
+Smithies.pdf,1,1,2,"Leonora / Kalgoorlie, SW Australia"
+Soto.pdf,1,2,2,"Chaitén, Los Lagos, Chile"
+Sottile.pdf,1,3,3,"Lago Argentino, Argentina, Patagonia, Avellaneda"
+Thomas.pdf,1,1,2,"Pittsfield, Massachusetts, USA"
+Tupper.pdf,1,0,0,sem localizações
+Wang.pdf,1,2,1,"Yunwu Mountain Grassland National Nature Reserve, Guyuan City, Ningxia Hui Autonomous Region, China"
+Wang2.pdf,1,2,3,North China Craton and the Yangtze Craton
+Wech.pdf,1,2,3,"Taʻū Island, American Samoa, Wake Island"
+Wen.pdf,1,2,1,"Northeastern U.S, Northewestern U.S"
+Wytiahlowsky.pdf,1,6,2,"Zemmgrund, Austria, Hornkees, Waxeggkees, Scharzensteinkees"
+Xu.pdf,1,1,1,"Luobei County, Hegang, Heilongjiang, China"
+Yin.pdf,1,5,3,"Wangqing, Jilin Province, China, Ne china, Paleo-Asian Ocean"
+Yu.pdf,1,0,4,sem localizações
+Zhang.pdf,1,3,6,northern China
+Zhang2.pdf,1,1,3,"Chengjiang fossil site in Yunnan, China"
+Zhu.pdf,1,0,3,sem localizações

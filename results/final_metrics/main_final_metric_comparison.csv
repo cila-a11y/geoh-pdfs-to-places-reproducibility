@@ -1,0 +1,5 @@
+method,gold,TP,FP,FN,precision,recall,F1,comment
+LLM_workflow_original_reported,259,144,209,115,0.407932,0.555985,0.470588,Original reported metrics before benchmark audit
+LLM_workflow_audited_final,241,135,216,106,0.384615,0.560166,0.456081,Final audited metric for revised manuscript
+NonLLM_rule_based_baseline_original_gold,259,42,470,217,0.082031,0.162162,0.108949,Simple baseline against original gold
+NonLLM_rule_based_baseline_audited_gold,241,42,470,199,0.082031,0.174274,0.111554,Simple baseline against audited gold

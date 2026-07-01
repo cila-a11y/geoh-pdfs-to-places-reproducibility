@@ -1,0 +1,13 @@
+\begin{table}[!htbp]
+\centering
+\caption{Comparison between the audited LLM workflow and a simple non-LLM baseline on the 99-article benchmark.}
+\label{tab:audited_baseline_comparison}
+\begin{tabular}{lrrrrrr}
+\hline
+Method & Gold & TP & FP & FN & Precision & Recall & \(F_1\) \\
+\hline
+Rule-based non-LLM baseline & 241 & 42 & 470 & 199 & 0.082 & 0.174 & 0.112 \\
+LLM workflow & 241 & 135 & 216 & 106 & 0.385 & 0.560 & 0.456 \\
+\hline
+\end{tabular}
+\end{table}

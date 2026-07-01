@@ -1,0 +1,19 @@
+{
+  "label": "minimal_corrected_gold",
+  "method": "non_llm_pypdf_regex_geographic_phrase_baseline",
+  "pdf_backend": "PyPDF2 1.26.0",
+  "total_papers": 99,
+  "total_gold": 241,
+  "TP": 42,
+  "FP": 470,
+  "FN": 199,
+  "precision": 0.08203125,
+  "recall": 0.17427385892116182,
+  "F1": 0.11155378486055777,
+  "matching": "deterministic lexical matching with SequenceMatcher and token overlap",
+  "notes": [
+    "No LLM is used for candidate extraction.",
+    "This is a deliberately simple baseline, not an optimised gazetteer or NER system.",
+    "Results should be interpreted as a lower-bound non-LLM reference."
+  ]
+}

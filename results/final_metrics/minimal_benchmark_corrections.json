@@ -1,0 +1,57 @@
+[
+  {
+    "pdf_name": "Zhu.pdf",
+    "ground_truth": "sem localizações",
+    "predicted_count": 3,
+    "old_TP": 0,
+    "old_FP": 3,
+    "old_FN": 2,
+    "new_TP": 0,
+    "new_FP": 3,
+    "new_FN": 0
+  },
+  {
+    "pdf_name": "Groh.pdf",
+    "ground_truth": "sem localizações",
+    "predicted_count": 11,
+    "old_TP": 0,
+    "old_FP": 10,
+    "old_FN": 0,
+    "new_TP": 0,
+    "new_FP": 11,
+    "new_FN": 0
+  },
+  {
+    "pdf_name": "Heinrich.pdf",
+    "ground_truth": "sem localizações",
+    "predicted_count": 2,
+    "old_TP": 0,
+    "old_FP": 2,
+    "old_FN": 3,
+    "new_TP": 0,
+    "new_FP": 2,
+    "new_FN": 0
+  },
+  {
+    "pdf_name": "Yu.pdf",
+    "ground_truth": "sem localizações",
+    "predicted_count": 4,
+    "old_TP": 0,
+    "old_FP": 4,
+    "old_FN": 4,
+    "new_TP": 0,
+    "new_FP": 4,
+    "new_FN": 0
+  },
+  {
+    "pdf_name": "Jin.pdf",
+    "ground_truth": "sem localizações",
+    "predicted_count": 11,
+    "old_TP": 9,
+    "old_FP": 2,
+    "old_FN": 0,
+    "new_TP": 0,
+    "new_FP": 11,
+    "new_FN": 0
+  }
+]

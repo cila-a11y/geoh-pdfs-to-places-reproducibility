@@ -1,0 +1,21 @@
+pdf_name,gold_count,stratum,ground_truth
+Ahmed.pdf,13,high_6plus,Amazon Basin; Xingu; Purus; Jutai; Ituí; Curuca; Putumayo; Nanay; Huallaga; Ucayali; Beni; Mamoré; Madre de Díos
+Fassbender.pdf,22,high_6plus,Estudo mundial
+Frassi.pdf,6,high_6plus,"Araç, Daday, Boyali, Turkey, Central Pontides"
+Wytiahlowsky.pdf,6,high_6plus,"Zemmgrund, Austria, Hornkees, Waxeggkees, Scharzensteinkees"
+Bazzi.pdf,1,low_1_2,Australia
+Blackburn.pdf,2,low_1_2,"Yosemite National Park, California,Lyell Canyon"
+Corradetti.pdf,1,low_1_2,Central Al-Hajar Mountains; Oman
+Harris.pdf,2,low_1_2,"Marapi volcano, Sumatra, Indonesia"
+Wang.pdf,2,low_1_2,"Yunwu Mountain Grassland National Nature Reserve, Guyuan City, Ningxia Hui Autonomous Region, China"
+Zhang2.pdf,1,low_1_2,"Chengjiang fossil site in Yunnan, China"
+Alessandrino.pdf,3,medium_3_5,"Ferrara Province, Gualdo,  Bando"
+Bouzari.pdf,5,medium_3_5,"British Columbia, Canada; Highland Valley; Mount Polley; Endako, Huckleberry"
+Brown.pdf,4,medium_3_5,"Las Cañadas, Tenerife, Canarias, Montana Blanca"
+Fan.pdf,3,medium_3_5,"Anshan, Benxi, China"
+Siachoque.pdf,3,medium_3_5,"Ibague / Neiva / Mocoa, Colombia"
+Zhang.pdf,3,medium_3_5,northern China
+Jia.pdf,0,zero_gold,sem localizações (amostras de coleções)
+Jin.pdf,0,zero_gold,sem localizações
+Jones.pdf,0,zero_gold,sem localizações
+Tupper.pdf,0,zero_gold,sem localizações

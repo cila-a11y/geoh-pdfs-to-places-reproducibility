@@ -1,0 +1,33 @@
+# Secrets
+.env
+*.env
+private/
+*secret*
+*token*
+*key*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+venv_*/
+.pytest_cache/
+.ruff_cache/
+
+# Local data / copyrighted articles
+data/pdfs/
+PDFarticles/
+papers/
+benchmark_papers/papers/
+*.pdf
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs/temp
+*.log
+tmp/
+outputs/raw/

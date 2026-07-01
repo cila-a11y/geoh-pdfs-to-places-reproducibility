@@ -1,0 +1,226 @@
+run,pdf_name,stratum,gold_count,prediction_rank,predicted_name,importance_score,normalised_name
+1,Ahmed.pdf,high_6plus,13,1,"Amazon Basin, South America",9.0,amazon basin south america
+1,Ahmed.pdf,high_6plus,13,2,"Beni River, Bolivia",7.0,beni river bolivia
+1,Ahmed.pdf,high_6plus,13,3,Madre de Díos River,7.0,madre de dios river
+1,Ahmed.pdf,high_6plus,13,4,"Mamoré River, Bolivia",7.0,mamore river bolivia
+1,Fassbender.pdf,high_6plus,22,1,"Lau basin, Pacific",9.0,lau basin pacific
+1,Fassbender.pdf,high_6plus,22,2,"East Scotia Ridge, Scotia Sea",8.0,east scotia ridge scotia sea
+1,Fassbender.pdf,high_6plus,22,3,"Manus basin, Pacific",8.0,manus basin pacific
+1,Fassbender.pdf,high_6plus,22,4,"Izu-Bonin arc, Pacific",7.0,izu bonin arc pacific
+1,Fassbender.pdf,high_6plus,22,5,"Juan de Fuca Ridge, Pacific",7.0,juan de fuca ridge pacific
+1,Fassbender.pdf,high_6plus,22,6,"Mariana Trough, Pacific",7.0,mariana trough pacific
+1,Fassbender.pdf,high_6plus,22,7,"Mid-Atlantic Ridge, Atlantic",7.0,mid atlantic ridge atlantic
+1,Fassbender.pdf,high_6plus,22,8,"New Hebrides arc, Pacific",7.0,new hebrides arc pacific
+1,Frassi.pdf,high_6plus,6,1,"Daday Massif, Turkey",9.0,daday massif turkey
+1,Frassi.pdf,high_6plus,6,2,"Daday, Turkey",9.0,daday turkey
+1,Frassi.pdf,high_6plus,6,3,"Central Pontides, Turkey",8.0,central pontides turkey
+1,Frassi.pdf,high_6plus,6,4,"Intra-Pontide suture zone, Turkey",8.0,intra pontide suture zone turkey
+1,Bazzi.pdf,low_1_2,1,1,Australia,9.0,australia
+1,Bazzi.pdf,low_1_2,1,2,"Queensland, Australia",8.0,queensland australia
+1,Bazzi.pdf,low_1_2,1,3,"Western Australia, Australia",8.0,western australia australia
+1,Blackburn.pdf,low_1_2,2,1,"Yosemite National Park, California, USA",10.0,yosemite national park california usa
+1,Corradetti.pdf,low_1_2,1,1,"Al-Hajar Mountains, Oman",10.0,al hajar mountains oman
+1,Corradetti.pdf,low_1_2,1,2,Oman,9.0,oman
+1,Corradetti.pdf,low_1_2,1,3,Jabal Akhdar,8.0,jabal akhdar
+1,Corradetti.pdf,low_1_2,1,4,Saih Hatat,8.0,saih hatat
+1,Corradetti.pdf,low_1_2,1,5,Central Al-Hajar Mountains,7.0,central al hajar mountains
+1,Corradetti.pdf,low_1_2,1,6,Jabal Hafit,7.0,jabal hafit
+1,Harris.pdf,low_1_2,2,1,"Marapi volcano, Sumatra, Indonesia",10.0,marapi volcano sumatra indonesia
+1,Harris.pdf,low_1_2,2,2,"Sumatra, Indonesia",7.0,sumatra indonesia
+1,Harris.pdf,low_1_2,2,3,Indonesia,4.0,indonesia
+1,Zhang2.pdf,low_1_2,1,1,"Cambrian (Series 2, Stage 3) Eoredlichia–Wutingaspis trilobite biozone",9.0,cambrian series 2 stage 3 eoredlichia wutingaspis trilobite biozone
+1,Zhang2.pdf,low_1_2,1,2,"Yuanshan Member, Chiungchussu Formation, Yuxi, China",9.0,yuanshan member chiungchussu formation yuxi china
+1,Bouzari.pdf,medium_3_5,5,1,"British Columbia, Canada",9.0,british columbia canada
+1,Bouzari.pdf,medium_3_5,5,2,"Endako, British Columbia, Canada",8.0,endako british columbia canada
+1,Bouzari.pdf,medium_3_5,5,3,"Highland Valley, British Columbia, Canada",8.0,highland valley british columbia canada
+1,Bouzari.pdf,medium_3_5,5,4,"Huckleberry, British Columbia, Canada",8.0,huckleberry british columbia canada
+1,Bouzari.pdf,medium_3_5,5,5,"Mount Polley, British Columbia, Canada",8.0,mount polley british columbia canada
+1,Brown.pdf,medium_3_5,4,1,"Tenerife, Canary Islands, Spain",10.0,tenerife canary islands spain
+1,Brown.pdf,medium_3_5,4,2,"Teide-Pico Viejo volcanic complex, Tenerife, Spain",9.0,teide pico viejo volcanic complex tenerife spain
+1,Brown.pdf,medium_3_5,4,3,"Las Cañadas caldera, Tenerife, Spain",8.0,las canadas caldera tenerife spain
+1,Fan.pdf,medium_3_5,3,1,"Anshan-Benxia area, China",10.0,anshan benxia area china
+1,Fan.pdf,medium_3_5,3,2,North China Craton,9.0,north china craton
+1,Fan.pdf,medium_3_5,3,3,Jiao-Liao ancient land,8.0,jiao liao ancient land
+1,Fan.pdf,medium_3_5,3,4,Jiao-Liao-Ji Palaeoproterozoic active belt,7.0,jiao liao ji palaeoproterozoic active belt
+1,Fan.pdf,medium_3_5,3,5,Anshan Group,6.0,anshan group
+1,Fan.pdf,medium_3_5,3,6,Donggou,5.0,donggou
+1,Fan.pdf,medium_3_5,3,7,Dumushan mining area of Gongchangling,5.0,dumushan mining area of gongchangling
+1,Fan.pdf,medium_3_5,3,8,Gongchangling,5.0,gongchangling
+1,Fan.pdf,medium_3_5,3,9,Hujiamiaozi,5.0,hujiamiaozi
+1,Fan.pdf,medium_3_5,3,10,Jiajiagou,5.0,jiajiagou
+1,Fan.pdf,medium_3_5,3,11,Qianpaifangcun,5.0,qianpaifangcun
+1,Siachoque.pdf,medium_3_5,3,1,"Colombian Andes, Colombia",9.0,colombian andes colombia
+1,Siachoque.pdf,medium_3_5,3,2,"Southern Central Cordillera (SCC), Colombia",8.0,southern central cordillera scc colombia
+1,Siachoque.pdf,medium_3_5,3,3,"Upper Magdalena Valley (UMV), Colombia",8.0,upper magdalena valley umv colombia
+1,Siachoque.pdf,medium_3_5,3,4,"Paez Massif, Colombia",7.0,paez massif colombia
+1,Siachoque.pdf,medium_3_5,3,5,"Payande Stock, Colombia",7.0,payande stock colombia
+1,Siachoque.pdf,medium_3_5,3,6,"Sombrerillo Batholith, Colombia",7.0,sombrerillo batholith colombia
+1,Siachoque.pdf,medium_3_5,3,7,"Southern Ibague Batholith, Colombia",7.0,southern ibague batholith colombia
+1,Jia.pdf,zero_gold,0,1,"678E, China",10.0,678e china
+1,Jia.pdf,zero_gold,0,2,"67089, China",9.0,67089 china
+1,Jia.pdf,zero_gold,0,3,"6707, China",8.0,6707 china
+1,Jia.pdf,zero_gold,0,4,"67079, China",8.0,67079 china
+1,Jia.pdf,zero_gold,0,5,"6708, China",8.0,6708 china
+1,Jones.pdf,zero_gold,0,1,Chile,7.0,chile
+1,Jones.pdf,zero_gold,0,2,Namibia,7.0,namibia
+1,Jones.pdf,zero_gold,0,3,South Africa,7.0,south africa
+1,Tupper.pdf,zero_gold,0,1,"Lower Hutt, New Zealand",10.0,lower hutt new zealand
+1,Tupper.pdf,zero_gold,0,2,"Melbourne, Australia",10.0,melbourne australia
+1,Tupper.pdf,zero_gold,0,3,"Rotorua, New Zealand",9.0,rotorua new zealand
+2,Ahmed.pdf,high_6plus,13,1,"Amazon Basin, South America",10.0,amazon basin south america
+2,Ahmed.pdf,high_6plus,13,2,"Beni River, Bolivia",8.0,beni river bolivia
+2,Ahmed.pdf,high_6plus,13,3,"Madre de Díos River, Peru",8.0,madre de dios river peru
+2,Ahmed.pdf,high_6plus,13,4,"Mamoré River, Bolivia",8.0,mamore river bolivia
+2,Ahmed.pdf,high_6plus,13,5,"Curuca River, Brazil",6.0,curuca river brazil
+2,Ahmed.pdf,high_6plus,13,6,"Huallaga River, Peru",6.0,huallaga river peru
+2,Ahmed.pdf,high_6plus,13,7,"Ituí River, Brazil",6.0,itui river brazil
+2,Ahmed.pdf,high_6plus,13,8,"Jutai River, Brazil",6.0,jutai river brazil
+2,Ahmed.pdf,high_6plus,13,9,"Nanay River, Peru",6.0,nanay river peru
+2,Ahmed.pdf,high_6plus,13,10,"Purus River, Brazil",6.0,purus river brazil
+2,Ahmed.pdf,high_6plus,13,11,"Putumayo River, Colombia",6.0,putumayo river colombia
+2,Ahmed.pdf,high_6plus,13,12,"Ucayali River, Peru",6.0,ucayali river peru
+2,Ahmed.pdf,high_6plus,13,13,"Xingu River, Brazil",6.0,xingu river brazil
+2,Fassbender.pdf,high_6plus,22,1,"Lau basin, Tonga",9.0,lau basin tonga
+2,Fassbender.pdf,high_6plus,22,2,"East Scotia Ridge, South Atlantic Ocean",8.0,east scotia ridge south atlantic ocean
+2,Fassbender.pdf,high_6plus,22,3,"Manus basin, Bismarck Sea",8.0,manus basin bismarck sea
+2,Fassbender.pdf,high_6plus,22,4,"Izu-Bonin arc, Japan",7.0,izu bonin arc japan
+2,Fassbender.pdf,high_6plus,22,5,"Mariana Trough, Pacific Ocean",7.0,mariana trough pacific ocean
+2,Frassi.pdf,high_6plus,6,1,"Daday Massif, Turkey",9.0,daday massif turkey
+2,Frassi.pdf,high_6plus,6,2,"Central Pontides, Turkey",8.0,central pontides turkey
+2,Frassi.pdf,high_6plus,6,3,"Intra-Pontide suture zone, Turkey",8.0,intra pontide suture zone turkey
+2,Frassi.pdf,high_6plus,6,4,"Arkot Dağ Mélange, Turkey",6.0,arkot dag melange turkey
+2,Frassi.pdf,high_6plus,6,5,"Ayli Dağ ophiolite Unit, Turkey",6.0,ayli dag ophiolite unit turkey
+2,Frassi.pdf,high_6plus,6,6,"Istanbul-Zonguldak Terrane, Turkey",6.0,istanbul zonguldak terrane turkey
+2,Frassi.pdf,high_6plus,6,7,"Karabük-Kastamonu Basin, Turkey",6.0,karabuk kastamonu basin turkey
+2,Frassi.pdf,high_6plus,6,8,"Kargi Massif, Turkey",6.0,kargi massif turkey
+2,Frassi.pdf,high_6plus,6,9,"Sakarya Terrane, Turkey",6.0,sakarya terrane turkey
+2,Frassi.pdf,high_6plus,6,10,"Tarakli Flysch, Turkey",6.0,tarakli flysch turkey
+2,Bazzi.pdf,low_1_2,1,1,Australia,9.0,australia
+2,Bazzi.pdf,low_1_2,1,2,"Queensland, Australia",8.0,queensland australia
+2,Bazzi.pdf,low_1_2,1,3,"Western Australia, Australia",8.0,western australia australia
+2,Blackburn.pdf,low_1_2,2,1,"Yosemite National Park, California, USA",10.0,yosemite national park california usa
+2,Corradetti.pdf,low_1_2,1,1,"Al-Hajar Mountains, Oman",10.0,al hajar mountains oman
+2,Corradetti.pdf,low_1_2,1,2,Oman,9.0,oman
+2,Corradetti.pdf,low_1_2,1,3,Jabal Akhdar,8.0,jabal akhdar
+2,Corradetti.pdf,low_1_2,1,4,Saih Hatat,8.0,saih hatat
+2,Corradetti.pdf,low_1_2,1,5,Jabal Hafit,7.0,jabal hafit
+2,Corradetti.pdf,low_1_2,1,6,Jabal Wa'bah,7.0,jabal wa bah
+2,Harris.pdf,low_1_2,2,1,"Marapi volcano, Sumatra, Indonesia",10.0,marapi volcano sumatra indonesia
+2,Harris.pdf,low_1_2,2,2,"Sumatra, Indonesia",7.0,sumatra indonesia
+2,Harris.pdf,low_1_2,2,3,Mount St. Helens,6.0,mount st helens
+2,Harris.pdf,low_1_2,2,4,"Nevado del Ruiz, Colombia",6.0,nevado del ruiz colombia
+2,Harris.pdf,low_1_2,2,5,Pinatubo,6.0,pinatubo
+2,Zhang2.pdf,low_1_2,1,1,"Chengjiang, China",9.0,chengjiang china
+2,Zhang2.pdf,low_1_2,1,2,"Yuanshan Member, Chiungchussu Formation",8.0,yuanshan member chiungchussu formation
+2,Zhang2.pdf,low_1_2,1,3,Chengjiang Fossil Museum,4.0,chengjiang fossil museum
+2,Zhang2.pdf,low_1_2,1,4,"Yunnan Key Laboratory for Palaeobiology, Yunnan University",4.0,yunnan key laboratory for palaeobiology yunnan university
+2,Bouzari.pdf,medium_3_5,5,1,"British Columbia, Canada",10.0,british columbia canada
+2,Bouzari.pdf,medium_3_5,5,2,"Highland Valley, British Columbia",9.0,highland valley british columbia
+2,Bouzari.pdf,medium_3_5,5,3,"Mount Polley, British Columbia",9.0,mount polley british columbia
+2,Brown.pdf,medium_3_5,4,1,"Tenerife, Canary Islands, Spain",10.0,tenerife canary islands spain
+2,Brown.pdf,medium_3_5,4,2,"Teide-Pico Viejo volcanic complex, Tenerife",9.0,teide pico viejo volcanic complex tenerife
+2,Brown.pdf,medium_3_5,4,3,"Las Cañadas caldera, Tenerife",8.0,las canadas caldera tenerife
+2,Fan.pdf,medium_3_5,3,1,"Anshan-Benxia area, China",10.0,anshan benxia area china
+2,Fan.pdf,medium_3_5,3,2,North China Craton,9.0,north china craton
+2,Fan.pdf,medium_3_5,3,3,Jiao-Liao-Ji Palaeoproterozoic active belt,8.0,jiao liao ji palaeoproterozoic active belt
+2,Fan.pdf,medium_3_5,3,4,Anshan Group,7.0,anshan group
+2,Siachoque.pdf,medium_3_5,3,1,Southern Colombian Andes,9.0,southern colombian andes
+2,Siachoque.pdf,medium_3_5,3,2,Southern Ibague Batholith,9.0,southern ibague batholith
+2,Siachoque.pdf,medium_3_5,3,3,Algeciras Massif,8.0,algeciras massif
+2,Siachoque.pdf,medium_3_5,3,4,Altamira Massif,8.0,altamira massif
+2,Siachoque.pdf,medium_3_5,3,5,Colombian Cordilleras,8.0,colombian cordilleras
+2,Siachoque.pdf,medium_3_5,3,6,Mocoa Batholith,8.0,mocoa batholith
+2,Siachoque.pdf,medium_3_5,3,7,Paez Massif,8.0,paez massif
+2,Siachoque.pdf,medium_3_5,3,8,Payande Stock,8.0,payande stock
+2,Siachoque.pdf,medium_3_5,3,9,Sombrerillo Batholith,8.0,sombrerillo batholith
+2,Jia.pdf,zero_gold,0,1,"4, 670E",4.0,4 670e
+2,Jia.pdf,zero_gold,0,2,"5, 6708",4.0,5 6708
+2,Jia.pdf,zero_gold,0,3,6707,4.0,6707
+2,Jia.pdf,zero_gold,0,4,67079,4.0,67079
+2,Jia.pdf,zero_gold,0,5,6708,4.0,6708
+2,Jia.pdf,zero_gold,0,6,67089,4.0,67089
+2,Jia.pdf,zero_gold,0,7,6778,4.0,6778
+2,Jia.pdf,zero_gold,0,8,67783,4.0,67783
+2,Jones.pdf,zero_gold,0,1,Chile,7.0,chile
+2,Jones.pdf,zero_gold,0,2,Namibia,7.0,namibia
+2,Jones.pdf,zero_gold,0,3,South Africa,7.0,south africa
+2,Tupper.pdf,zero_gold,0,1,"Rotorua, New Zealand",9.0,rotorua new zealand
+2,Tupper.pdf,zero_gold,0,2,"La Soufrière volcano, St. Vincent",7.0,la soufriere volcano st vincent
+2,Tupper.pdf,zero_gold,0,3,"Mount Pinatubo, Philippines",7.0,mount pinatubo philippines
+3,Ahmed.pdf,high_6plus,13,1,"Amazon Basin, Brazil, Peru, Bolivia",9.0,amazon basin brazil peru bolivia
+3,Ahmed.pdf,high_6plus,13,2,"Beni River, Bolivia",8.0,beni river bolivia
+3,Ahmed.pdf,high_6plus,13,3,"Mamoré River, Bolivia",8.0,mamore river bolivia
+3,Ahmed.pdf,high_6plus,13,4,"Madre de Díos River, Peru",7.0,madre de dios river peru
+3,Fassbender.pdf,high_6plus,22,1,"Lau basin, Tonga",9.0,lau basin tonga
+3,Fassbender.pdf,high_6plus,22,2,East Scotia Ridge,8.0,east scotia ridge
+3,Fassbender.pdf,high_6plus,22,3,Manus basin,8.0,manus basin
+3,Fassbender.pdf,high_6plus,22,4,Mariana Trough,7.0,mariana trough
+3,Fassbender.pdf,high_6plus,22,5,Mid-ocean ridges (MORs),7.0,mid ocean ridges mors
+3,Fassbender.pdf,high_6plus,22,6,New Hebrides arc-back arc,7.0,new hebrides arc back arc
+3,Frassi.pdf,high_6plus,6,1,"Daday Massif, Turkey",9.0,daday massif turkey
+3,Frassi.pdf,high_6plus,6,2,"Daday Unit, Turkey",9.0,daday unit turkey
+3,Frassi.pdf,high_6plus,6,3,"Central Pontides, Turkey",8.0,central pontides turkey
+3,Frassi.pdf,high_6plus,6,4,"Intra-Pontide suture zone, Turkey",8.0,intra pontide suture zone turkey
+3,Bazzi.pdf,low_1_2,1,1,Australia,9.0,australia
+3,Bazzi.pdf,low_1_2,1,2,"Queensland, Australia",8.0,queensland australia
+3,Bazzi.pdf,low_1_2,1,3,Western Australia,8.0,western australia
+3,Blackburn.pdf,low_1_2,2,1,"Yosemite National Park, California, USA",10.0,yosemite national park california usa
+3,Blackburn.pdf,low_1_2,2,2,"Daff Dome, Tuolumne Meadows, California, USA",9.0,daff dome tuolumne meadows california usa
+3,Corradetti.pdf,low_1_2,1,1,"Al-Hajar Mountains, Oman",10.0,al hajar mountains oman
+3,Corradetti.pdf,low_1_2,1,2,Oman,9.0,oman
+3,Corradetti.pdf,low_1_2,1,3,Jabal Akhdar,8.0,jabal akhdar
+3,Corradetti.pdf,low_1_2,1,4,Saih Hatat,8.0,saih hatat
+3,Harris.pdf,low_1_2,2,1,"Marapi volcano, Sumatra, Indonesia",10.0,marapi volcano sumatra indonesia
+3,Harris.pdf,low_1_2,2,2,"Sumatra, Indonesia",7.0,sumatra indonesia
+3,Harris.pdf,low_1_2,2,3,Mount St. Helens,6.0,mount st helens
+3,Harris.pdf,low_1_2,2,4,"Nevado del Ruiz, Columbia",6.0,nevado del ruiz columbia
+3,Harris.pdf,low_1_2,2,5,Pinatubo,6.0,pinatubo
+3,Zhang2.pdf,low_1_2,1,1,"Yuanshan Member, Chiungchussu Formation, Yunnan, China",9.0,yuanshan member chiungchussu formation yunnan china
+3,Zhang2.pdf,low_1_2,1,2,"Chengjiang Fossil Museum, Yuxi, China",7.0,chengjiang fossil museum yuxi china
+3,Bouzari.pdf,medium_3_5,5,1,"British Columbia, Canada",9.0,british columbia canada
+3,Bouzari.pdf,medium_3_5,5,2,"Endako, British Columbia",9.0,endako british columbia
+3,Bouzari.pdf,medium_3_5,5,3,"Highland Valley, British Columbia",9.0,highland valley british columbia
+3,Bouzari.pdf,medium_3_5,5,4,"Huckleberry, British Columbia",9.0,huckleberry british columbia
+3,Bouzari.pdf,medium_3_5,5,5,"Mount Polley, British Columbia",9.0,mount polley british columbia
+3,Brown.pdf,medium_3_5,4,1,"Tenerife, Canary Islands, Spain",9.0,tenerife canary islands spain
+3,Brown.pdf,medium_3_5,4,2,"Las Cañadas caldera, Tenerife, Spain",8.0,las canadas caldera tenerife spain
+3,Brown.pdf,medium_3_5,4,3,"Teide-Pico Viejo volcanic complex, Tenerife, Spain",8.0,teide pico viejo volcanic complex tenerife spain
+3,Fan.pdf,medium_3_5,3,1,"Anshan-Benxia area, China",10.0,anshan benxia area china
+3,Fan.pdf,medium_3_5,3,2,North China Craton,8.0,north china craton
+3,Fan.pdf,medium_3_5,3,3,Anshan Group,7.0,anshan group
+3,Fan.pdf,medium_3_5,3,4,Jiao-Liao-Ji Palaeoproterozoic active belt,6.0,jiao liao ji palaeoproterozoic active belt
+3,Fan.pdf,medium_3_5,3,5,Benxi,5.0,benxi
+3,Fan.pdf,medium_3_5,3,6,Cigou,5.0,cigou
+3,Fan.pdf,medium_3_5,3,7,Dayugou,5.0,dayugou
+3,Fan.pdf,medium_3_5,3,8,Donggou,5.0,donggou
+3,Fan.pdf,medium_3_5,3,9,Dumushan mining area of Gongchangling,5.0,dumushan mining area of gongchangling
+3,Fan.pdf,medium_3_5,3,10,Gongchangling,5.0,gongchangling
+3,Fan.pdf,medium_3_5,3,11,Hujiamiaozi,5.0,hujiamiaozi
+3,Fan.pdf,medium_3_5,3,12,Jiajiagou,5.0,jiajiagou
+3,Fan.pdf,medium_3_5,3,13,Liaoyang,5.0,liaoyang
+3,Fan.pdf,medium_3_5,3,14,Qianpaifangcun,5.0,qianpaifangcun
+3,Fan.pdf,medium_3_5,3,15,Yingtaoyuan,5.0,yingtaoyuan
+3,Siachoque.pdf,medium_3_5,3,1,Algeciras Massif,7.0,algeciras massif
+3,Siachoque.pdf,medium_3_5,3,2,Altamira Massif,7.0,altamira massif
+3,Siachoque.pdf,medium_3_5,3,3,Anchique Stock,7.0,anchique stock
+3,Siachoque.pdf,medium_3_5,3,4,Astilleros Pluton,7.0,astilleros pluton
+3,Siachoque.pdf,medium_3_5,3,5,Minas Pluton,7.0,minas pluton
+3,Siachoque.pdf,medium_3_5,3,6,Mocoa Batholith,7.0,mocoa batholith
+3,Siachoque.pdf,medium_3_5,3,7,Naranjos Pluton,7.0,naranjos pluton
+3,Siachoque.pdf,medium_3_5,3,8,Paez Massif,7.0,paez massif
+3,Siachoque.pdf,medium_3_5,3,9,Payande Stock,7.0,payande stock
+3,Siachoque.pdf,medium_3_5,3,10,San Cayetano Stock,7.0,san cayetano stock
+3,Siachoque.pdf,medium_3_5,3,11,Sombrerillo Batholith,7.0,sombrerillo batholith
+3,Siachoque.pdf,medium_3_5,3,12,Southern Ibague Batholith,7.0,southern ibague batholith
+3,Jia.pdf,zero_gold,0,1,"67079, China",9.0,67079 china
+3,Jia.pdf,zero_gold,0,2,"6708, China",9.0,6708 china
+3,Jia.pdf,zero_gold,0,3,"67089, China",9.0,67089 china
+3,Jia.pdf,zero_gold,0,4,"6778, China",9.0,6778 china
+3,Jia.pdf,zero_gold,0,5,"67781, China",9.0,67781 china
+3,Jones.pdf,zero_gold,0,1,Chile,7.0,chile
+3,Jones.pdf,zero_gold,0,2,Namibia,7.0,namibia
+3,Jones.pdf,zero_gold,0,3,South Africa,7.0,south africa
+3,Tupper.pdf,zero_gold,0,1,"Rotorua, New Zealand",9.0,rotorua new zealand
+3,Tupper.pdf,zero_gold,0,2,"La Soufrière volcano, St. Vincent",7.0,la soufriere volcano st vincent
+3,Tupper.pdf,zero_gold,0,3,"Mount Pinatubo, Philippines",7.0,mount pinatubo philippines
+3,Tupper.pdf,zero_gold,0,4,St. Vincent,7.0,st vincent

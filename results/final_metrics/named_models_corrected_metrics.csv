@@ -1,0 +1,7 @@
+model,gold,TP,FP,FN,precision,recall,F1,source_path
+Ministral-8B,241,140,195,101,0.417910,0.580913,0.486111,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_ministral_8b.json
+Llama-3.3-70B,241,145,232,96,0.384615,0.601660,0.469256,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_llama_3.3_70b.json
+GPT-4o,241,127,216,114,0.370262,0.526971,0.434932,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_chat_gpt.json
+Mistral Large,241,154,332,87,0.316872,0.639004,0.423659,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_mistral_large.json
+Llama-4-Scout-17B,241,130,282,111,0.315534,0.539419,0.398162,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_llama_4.json
+Mistral Medium,241,89,264,152,0.252125,0.369295,0.299663,work/benchmark_papers/outputs_existing/extraction_reports/named_models/result_mistral_medium.json

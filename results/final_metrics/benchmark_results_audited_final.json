@@ -1,0 +1,2008 @@
+{
+  "configuration": {
+    "PERCENTILE_CUTOFF": 70,
+    "MAX_TOKENS_PER_PART": 10000,
+    "OVERLAP_PERCENTAGE": 0.15,
+    "SYSTEM_PROMPT": "Your job is to extract the researched locations from a excerpt of a geological research paper. Return the research locations in json with the given format. pay attention to the importance score, give a higher score to locations who are more important to the paper and a lower score to locations that are only mentioned in passing.",
+    "APPEND_ABSTRACT_TO_CONTEXT": true,
+    "LLM_API_URL_BENCHMARK_EVALUATOR": "https://api.groq.com/openai/v1",
+    "LLM_API_KEY_BENCHMARK_EVALUATOR": "REDACTED",
+    "LLM_MODEL_BENCHMARK_EVALUATOR": "meta-llama/llama-4-scout-17b-16e-instruct"
+  },
+  "results": [
+    {
+      "pdf_name": "Candeiro.pdf",
+      "ground_truth": "São Marcos Bay, Maranhão, Brazil; Coast of Paraíba, Pernambuco, Alagoas, and Sergipe",
+      "predicted_truth": [
+        "São Luís Basin, Brazil",
+        "Paraíba Basin, Brazil",
+        "Sergipe-Alagoas Basin, Brazil"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 5.741935729980469,
+      "approx_input_token_count": 4583,
+      "importance_scores": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Blackburn.pdf",
+      "ground_truth": "Yosemite National Park, California,Lyell Canyon",
+      "predicted_truth": [
+        "Yosemite National Park, USA"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.1690804958343506,
+      "approx_input_token_count": 3669,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Gray.pdf",
+      "ground_truth": "Lake Ballinger, Washington, USA",
+      "predicted_truth": [
+        "Lake Ballinger, USA",
+        "Tacoma Smelter, USA",
+        "Tacoma smelter, USA"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 5.295095205307007,
+      "approx_input_token_count": 12996,
+      "importance_scores": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Frassi.pdf",
+      "ground_truth": "Araç, Daday, Boyali, Turkey, Central Pontides",
+      "predicted_truth": [
+        "Intra-Pontide suture zone, Turkey",
+        "Daday Massif, Turkey",
+        "Aegean Sea, Turkey",
+        "Black Sea, Turkey",
+        "Daday Unit, Turkey",
+        "Istanbul–Zonguldak, Turkey"
+      ],
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 4,
+      "extraction_time_seconds": 9.295734882354736,
+      "approx_input_token_count": 14465,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        8,
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Zhu.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "subcontinental lithospheric mantle (SCLM), Global",
+        "subducted marine sediments, Global",
+        "overlying mantle wedge, Global"
+      ],
+      "true_positive": 0,
+      "false_positive": 3,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.7338743209838867,
+      "approx_input_token_count": 3262,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Biass.pdf",
+      "ground_truth": "Canary Islands, La Palma, Corazoncillo in Las Manchas",
+      "predicted_truth": [
+        "La Palma, Spain",
+        "Canary Islands, Spain"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 4.700398921966553,
+      "approx_input_token_count": 13100,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Yin.pdf",
+      "ground_truth": "Wangqing, Jilin Province, China, Ne china, Paleo-Asian Ocean",
+      "predicted_truth": [
+        "Wangqing area, China",
+        "Changchun-Yanji suture zone, China",
+        "NE China, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 4,
+      "extraction_time_seconds": 15.741899013519287,
+      "approx_input_token_count": 25764,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Oravecz.pdf",
+      "ground_truth": "Mediterranean, Pannonian Basin",
+      "predicted_truth": [
+        "Pannonian Basin, Europe"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 1.8624296188354492,
+      "approx_input_token_count": 3003,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Phillips.pdf",
+      "ground_truth": "Max, North Dakota, ",
+      "predicted_truth": [
+        "Prairie Pothole Region (PPR), United States",
+        "Missouri Coteau, United States",
+        "North Dakota, United States"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.737971544265747,
+      "approx_input_token_count": 7289,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Groh.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Neosuchia, Global",
+        "Tethysuchia, Global",
+        "Dyrosauridae, Global",
+        "Late Triassic, Global",
+        "Early Jurassic, Global",
+        "Late Cretaceous, Global",
+        "K/Pg boundary, Global",
+        "Goniopholididae, Global",
+        "Paralligatoridae, Global",
+        "Atoposauridae, Global",
+        "Eusuchia, Global"
+      ],
+      "true_positive": 0,
+      "false_positive": 11,
+      "false_negative": 0,
+      "extraction_time_seconds": 14.505914211273193,
+      "approx_input_token_count": 15911,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        9,
+        9,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "pdf_name": "Li.pdf",
+      "ground_truth": "Tiber, south China",
+      "predicted_truth": [
+        "Songpan-Ganzi terrane, China",
+        "Tibetan Plateau, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.4534432888031006,
+      "approx_input_token_count": 3717,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Maloney.pdf",
+      "ground_truth": "Avalon, Newfoundland, Canada, La Manche",
+      "predicted_truth": [
+        "La Manche, Canada"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.0096888542175293,
+      "approx_input_token_count": 9526,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Bouzari.pdf",
+      "ground_truth": "British Columbia, Canada; Highland Valley; Mount Polley; Endako, Huckleberry",
+      "predicted_truth": [
+        "Highland Valley, Canada"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 4,
+      "extraction_time_seconds": 4.1819939613342285,
+      "approx_input_token_count": 12719,
+      "importance_scores": [
+        8
+      ]
+    },
+    {
+      "pdf_name": "Nugraha.pdf",
+      "ground_truth": "Costa NW da australia, Gorgon slide",
+      "predicted_truth": [
+        "Gorgon slide, Australia"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.556800603866577,
+      "approx_input_token_count": 2540,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Bruand.pdf",
+      "ground_truth": "Rogart,  Northern Highlands, Scotland, strontian",
+      "predicted_truth": [
+        "Strontian, United Kingdom",
+        "Rogart, United Kingdom"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.2600529193878174,
+      "approx_input_token_count": 2355,
+      "importance_scores": [
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Ellis.pdf",
+      "ground_truth": "Mauna Loa, Hawai'i, Kilauea",
+      "predicted_truth": [
+        "Mauna Loa, United States",
+        "Kīlauea, United States"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 5.349380016326904,
+      "approx_input_token_count": 6450,
+      "importance_scores": [
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Bock.pdf",
+      "ground_truth": "Guérande, France",
+      "predicted_truth": [
+        "Variscan South Armorican Domain, France",
+        "Guérande leucogranite, France",
+        "Pen Ar Ran uranium deposit, France"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 0,
+      "extraction_time_seconds": 4.966170310974121,
+      "approx_input_token_count": 8154,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Reid.pdf",
+      "ground_truth": "Tanami Desert; Gawler Craton, southern Yilgarn Craton, oberon prospect",
+      "predicted_truth": [
+        "Coyote Prospect, Australia",
+        "Oberon Prospect, Australia"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 2,
+      "extraction_time_seconds": 2.1520321369171143,
+      "approx_input_token_count": 6009,
+      "importance_scores": [
+        10,
+        10
+      ]
+    },
+    {
+      "pdf_name": "Erpul.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Ghent University, Belgium, Belgium"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 1.6482887268066406,
+      "approx_input_token_count": 6536,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Howe.pdf",
+      "ground_truth": "Labrador Sea, Bermuda Rise",
+      "predicted_truth": [
+        "North Atlantic Ocean, Atlantic Ocean",
+        "Labrador Sea, Canada"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.2265048027038574,
+      "approx_input_token_count": 2325,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Heinrich.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "arc magma, global",
+        "upper crust, global"
+      ],
+      "true_positive": 0,
+      "false_positive": 2,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.8366036415100098,
+      "approx_input_token_count": 2754,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Drymoni.pdf",
+      "ground_truth": "Santorini, Fouque, Daphne, Smith, Reck, Niki, Liastsikas,  Greece",
+      "predicted_truth": [
+        "Nea Kameni Island, Greece",
+        "Santorini, Greece",
+        "Kokkina Nera, Greece",
+        "Mikra Kameni Island, Greece",
+        "Georgios double crater, Greece",
+        "Kameni Fouque, Greece",
+        "Ktenas, Greece"
+      ],
+      "true_positive": 2,
+      "false_positive": 5,
+      "false_negative": 6,
+      "extraction_time_seconds": 9.714077949523926,
+      "approx_input_token_count": 16294,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        7,
+        6,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Pittau.pdf",
+      "ground_truth": "Fontanelice / Sassoleone / San Clemente, Bologna, Italy, Sillaro River basin, Northern Apennines",
+      "predicted_truth": [
+        "Sillaro River basin, Italy",
+        "Castel San Pietro Terme, Italy",
+        "Firenzuola, Italy",
+        "Sassoleone, Italy",
+        "San Clemente, Italy",
+        "Piancaldoli, Italy",
+        "Ligurian claystones, Italy",
+        "Epiligurian claystones, Italy",
+        "Padano-Adriatic claystones, Italy"
+      ],
+      "true_positive": 3,
+      "false_positive": 6,
+      "false_negative": 2,
+      "extraction_time_seconds": 5.23708438873291,
+      "approx_input_token_count": 16932,
+      "importance_scores": [
+        10,
+        5,
+        5,
+        5,
+        5,
+        5,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Fagereng.pdf",
+      "ground_truth": "New zealand (ao largo da costa a NE)",
+      "predicted_truth": [
+        "Hikurangi margin, New Zealand",
+        "Pāpaku splay fault, New Zealand"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.4192347526550293,
+      "approx_input_token_count": 3612,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Cronier.pdf",
+      "ground_truth": "Étrochey, France",
+      "predicted_truth": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 0.2232370376586914,
+      "approx_input_token_count": 0,
+      "importance_scores": []
+    },
+    {
+      "pdf_name": "Xu.pdf",
+      "ground_truth": "Luobei County, Hegang, Heilongjiang, China",
+      "predicted_truth": [
+        "Heilongjiang accretionary complex, China"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.045778274536133,
+      "approx_input_token_count": 3856,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Perera.pdf",
+      "ground_truth": "Dumfries / Girvan, Scotland, Hawkwood Burn",
+      "predicted_truth": [
+        "Hawkwood Burn, Scotland",
+        "Leadhills, Scotland",
+        "Southern Uplands terrane, Scotland"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.9967422485351562,
+      "approx_input_token_count": 9334,
+      "importance_scores": [
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "pdf_name": "Berner.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 0.06104874610900879,
+      "approx_input_token_count": 0,
+      "importance_scores": []
+    },
+    {
+      "pdf_name": "Gliwa.pdf",
+      "ground_truth": "NW Iran",
+      "predicted_truth": [
+        "Aras Valley, Iran"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.387047290802002,
+      "approx_input_token_count": 4245,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Keeble.pdf",
+      "ground_truth": "Victoria State (eastern), Australia",
+      "predicted_truth": [
+        "Eastern Uplands of Victoria, Australia",
+        "Gunai-kurnai, Taungurung and Wurundjeri people's traditional lands, Australia",
+        "Victoria, Australia, Australia"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 0,
+      "extraction_time_seconds": 4.512773275375366,
+      "approx_input_token_count": 13316,
+      "importance_scores": [
+        10,
+        8,
+        10
+      ]
+    },
+    {
+      "pdf_name": "Ji.pdf",
+      "ground_truth": "Zhu Hai / Shen Zhen, China, Pearl River, Xijian River",
+      "predicted_truth": [
+        "Pearl River Estuary (PRE), China",
+        "Pearl River Basin (PRB), China",
+        "Pearl River Basin, China"
+      ],
+      "true_positive": 0,
+      "false_positive": 3,
+      "false_negative": 4,
+      "extraction_time_seconds": 6.104353666305542,
+      "approx_input_token_count": 12298,
+      "importance_scores": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "pdf_name": "Qu.pdf",
+      "ground_truth": "sem localizações (amostras de coleções)",
+      "predicted_truth": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 0.2258470058441162,
+      "approx_input_token_count": 0,
+      "importance_scores": []
+    },
+    {
+      "pdf_name": "Roback.pdf",
+      "ground_truth": "Gorkha, Nepal, Himalaya",
+      "predicted_truth": [
+        "Barpak, Nepal",
+        "Gorkha, Nepal",
+        "Langtang, Nepal"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 2,
+      "extraction_time_seconds": 5.149925231933594,
+      "approx_input_token_count": 15496,
+      "importance_scores": [
+        10,
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Thomas.pdf",
+      "ground_truth": "Pittsfield, Massachusetts, USA",
+      "predicted_truth": [
+        "Housatonic River, USA",
+        "Pittsfield, Massachusetts, USA"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.0718491077423096,
+      "approx_input_token_count": 1408,
+      "importance_scores": [
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Guarino.pdf",
+      "ground_truth": "Monte Carmelo, Coromandel, Minas Gerais, Brazil, Tres Ranchos, Sao Francisco, Osvaldo",
+      "predicted_truth": [
+        "Três Ranchos, Brazil",
+        "São Francisco Craton, Brazil",
+        "Paraná Basin, Brazil",
+        "Osvaldo França, Brazil"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 2,
+      "extraction_time_seconds": 7.86784291267395,
+      "approx_input_token_count": 13237,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Ma.pdf",
+      "ground_truth": "Habuqier / Wayao, China, Laurentia",
+      "predicted_truth": [
+        "Bainaimiao arc terrane (BAT), China",
+        "North China Craton (NCC), China",
+        "Ondor Sum subduction complex, China",
+        "Solonker suture zone, China",
+        "Chaganhebu Formation, China",
+        "Damaoqi region, China",
+        "Wayao section, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 6,
+      "false_negative": 2,
+      "extraction_time_seconds": 10.107413291931152,
+      "approx_input_token_count": 13785,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        7,
+        7,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Normandeau.pdf",
+      "ground_truth": "Atlântico norte, a leste da costa do Canadá, Laurentian Fan",
+      "predicted_truth": [
+        "Laurentian Fan, Canada",
+        "Scotian Slope, Canada"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.142113447189331,
+      "approx_input_token_count": 3238,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Innocenzi.pdf",
+      "ground_truth": "Uganda / Democratic Republic of Congo, Toro Ankole, Virgunga, Fort Portal, Bunyaruguru, Katwe-kikorongo",
+      "predicted_truth": [
+        "Toro Ankole, Uganda",
+        "Virunga, Democratic Republic of the Congo",
+        "Fort Portal, Uganda",
+        "Ndale, Uganda",
+        "Rusekere, Uganda"
+      ],
+      "true_positive": 3,
+      "false_positive": 2,
+      "false_negative": 4,
+      "extraction_time_seconds": 11.946040153503418,
+      "approx_input_token_count": 26602,
+      "importance_scores": [
+        8,
+        8,
+        7,
+        6,
+        6
+      ]
+    },
+    {
+      "pdf_name": "Bandopadhyay.pdf",
+      "ground_truth": "Andaman & Great Nicobar Islands, West Burma, Sumatra, Sundaland",
+      "predicted_truth": [
+        "Andaman-Nicobar Archipelago, India",
+        "Andaman Ophiolites, India",
+        "West Burma Block, Myanmar",
+        "Andaman and Nicobar Islands, India",
+        "Sundaland, Indonesia"
+      ],
+      "true_positive": 4,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 12.766562223434448,
+      "approx_input_token_count": 27624,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Balestro.pdf",
+      "ground_truth": "Western Alps; Monviso",
+      "predicted_truth": [
+        "Monviso meta-ophiolite Complex, Italy",
+        "Western Alps, Italy",
+        "Baracun Shear Zone, Italy"
+      ],
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 5.809508323669434,
+      "approx_input_token_count": 13639,
+      "importance_scores": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Sottile.pdf",
+      "ground_truth": "Lago Argentino, Argentina, Patagonia, Avellaneda",
+      "predicted_truth": [
+        "Patagonia, Argentina",
+        "Lago Argentino, Argentina",
+        "Península Avellaneda, Argentina"
+      ],
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 4.115989685058594,
+      "approx_input_token_count": 7400,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Long.pdf",
+      "ground_truth": "Aberdeenshire, Scotland, Rhynie",
+      "predicted_truth": [
+        "Rhynie chert, Scotland",
+        "NHMUK PI P 31521 b, United Kingdom",
+        "NHMUK PI In 24675, United Kingdom",
+        "NHMUK PI In 27364, United Kingdom",
+        "Natural History Museum, London, United Kingdom"
+      ],
+      "true_positive": 1,
+      "false_positive": 4,
+      "false_negative": 1,
+      "extraction_time_seconds": 9.065424680709839,
+      "approx_input_token_count": 30361,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Wytiahlowsky.pdf",
+      "ground_truth": "Zemmgrund, Austria, Hornkees, Waxeggkees, Scharzensteinkees",
+      "predicted_truth": [
+        "Upper Zemmgrund Valley, Austria",
+        "Upper Zemmgrund, Austria"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 4,
+      "extraction_time_seconds": 6.0936126708984375,
+      "approx_input_token_count": 13959,
+      "importance_scores": [
+        10,
+        10
+      ]
+    },
+    {
+      "pdf_name": "Qian.pdf",
+      "ground_truth": "Bismark Sea",
+      "predicted_truth": [
+        "Bismarck Sea, Papua New Guinea",
+        "Indo-Pacific Warm Pool (IPWP), Global",
+        "Sepik River, Papua New Guinea",
+        "Western tropical Pacific, Global"
+      ],
+      "true_positive": 1,
+      "false_positive": 3,
+      "false_negative": 0,
+      "extraction_time_seconds": 5.535521030426025,
+      "approx_input_token_count": 9715,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Skoglund.pdf",
+      "ground_truth": " Grønli-Seter cave system, Rovassdalen",
+      "predicted_truth": [
+        "Grønli-Seter cave system, Norway",
+        "Røvassdalen valley, Norway",
+        "Ranfjorden, Norway",
+        "Svartisen ice caps, Norway",
+        "Labyrinten, Norway",
+        "Røvassdalen, Norway"
+      ],
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 0,
+      "extraction_time_seconds": 10.064035177230835,
+      "approx_input_token_count": 14929,
+      "importance_scores": [
+        10,
+        8,
+        7,
+        6,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Schiettecatte.pdf",
+      "ground_truth": "Maarkedal (50°46′29′′ N, 3°35′11′′ E), Belgium",
+      "predicted_truth": [
+        "non-erodible flume, Not specified",
+        "erodible gully, Not specified",
+        "rainfall simulation, Not specified"
+      ],
+      "true_positive": 0,
+      "false_positive": 3,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.826038360595703,
+      "approx_input_token_count": 4132,
+      "importance_scores": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Petrescu.pdf",
+      "ground_truth": "East Europe, Ukranian Shield",
+      "predicted_truth": [
+        "East European Craton (EEC), Europe",
+        "Trans-European Suture Zone (TESZ), Europe",
+        "Fennoscandia, Europe",
+        "Trans European Suture Zone (TESZ), Europe",
+        "Pannonian Basin, Europe"
+      ],
+      "true_positive": 2,
+      "false_positive": 3,
+      "false_negative": 1,
+      "extraction_time_seconds": 8.535249471664429,
+      "approx_input_token_count": 15095,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Bos.pdf",
+      "ground_truth": "Winterswijk, Netherlands",
+      "predicted_truth": [
+        "Winterswijk, Netherlands",
+        "Bonenburg, Germany",
+        "Schandelah-1, Germany",
+        "Mingolsheim, Germany",
+        "Bonenburg section, Germany",
+        "St. Audrie’s Bay, UK"
+      ],
+      "true_positive": 1,
+      "false_positive": 5,
+      "false_negative": 0,
+      "extraction_time_seconds": 8.757224559783936,
+      "approx_input_token_count": 16817,
+      "importance_scores": [
+        10,
+        8,
+        7,
+        7,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Sherifa.pdf",
+      "ground_truth": "Qena / Asyut, Egypt, Eastern Desert",
+      "predicted_truth": [
+        "Nubian Sandstone Aquifer System (NSAS), Egypt",
+        "Eastern Desert, Egypt",
+        "Sinai Peninsula, Egypt",
+        "Negev and Arava Valleys, Israel",
+        "Disi aquifer, Jordan"
+      ],
+      "true_positive": 1,
+      "false_positive": 3,
+      "false_negative": 1,
+      "extraction_time_seconds": 6.779316186904907,
+      "approx_input_token_count": 10209,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "pdf_name": "Creixell.pdf",
+      "ground_truth": "Punta Colorada, Cachiyuyo, Chile",
+      "predicted_truth": [
+        "Punta Colorada, Chile",
+        "Cachiyuyo, Chile",
+        "Mina La Unión, Chile",
+        "El Pleito, Chile",
+        "Los Cristales, Chile",
+        "Dos Amigos, Chile",
+        "Tricolor, Chile",
+        "Cretaceous porphyry copper deposits of northern Chile, Chile",
+        "Mina Unión or Frontera, Chile",
+        "Tricolor porphyries, Chile",
+        "Atacama Fault System, Chile",
+        "Chañarcillo Group rocks, Chile",
+        "Mochica Orogenic event, Perú"
+      ],
+      "true_positive": 2,
+      "false_positive": 10,
+      "false_negative": 0,
+      "extraction_time_seconds": 22.27938461303711,
+      "approx_input_token_count": 47659,
+      "importance_scores": [
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        10,
+        8,
+        8,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Kim.pdf",
+      "ground_truth": "Uijeongbu / Pocheon, Korea",
+      "predicted_truth": [
+        "Seoul, South Korea",
+        "Uijeongbu, South Korea",
+        "Pocheon, South Korea",
+        "Gimhwa, South Korea",
+        "Seoul–Uijeongbu unit, Korea",
+        "Pocheon–Gimhwa pluton unit, Korea",
+        "Gwanaksan pluton, Korea"
+      ],
+      "true_positive": 2,
+      "false_positive": 5,
+      "false_negative": 0,
+      "extraction_time_seconds": 11.675300598144531,
+      "approx_input_token_count": 13916,
+      "importance_scores": [
+        8,
+        7,
+        7,
+        6,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Tupper.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 0.0513150691986084,
+      "approx_input_token_count": 0,
+      "importance_scores": []
+    },
+    {
+      "pdf_name": "Bassoo.pdf",
+      "ground_truth": "Mason, Texas",
+      "predicted_truth": [
+        "Mason County, Texas, United States",
+        "Llano Uplift, United States",
+        "Texas, United States",
+        "Australia, Australia",
+        "Brazil, Brazil",
+        "Colombia, Colombia",
+        "Germany, Germany",
+        "Guyana, Guyana"
+      ],
+      "true_positive": 0,
+      "false_positive": 7,
+      "false_negative": 1,
+      "extraction_time_seconds": 9.37638545036316,
+      "approx_input_token_count": 13119,
+      "importance_scores": [
+        10,
+        8,
+        10,
+        7,
+        6,
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "pdf_name": "Lutz.pdf",
+      "ground_truth": "Death Valley, USA",
+      "predicted_truth": [
+        "Death Valley region (DVR), United States",
+        "Sierra Nevada, United States",
+        "Colorado Plateau, United States",
+        "Spring Mountains, United States",
+        "Mojave block, United States"
+      ],
+      "true_positive": 0,
+      "false_positive": 4,
+      "false_negative": 1,
+      "extraction_time_seconds": 4.69153904914856,
+      "approx_input_token_count": 3561,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        6,
+        6
+      ]
+    },
+    {
+      "pdf_name": "Bazzi.pdf",
+      "ground_truth": "Australia",
+      "predicted_truth": [
+        "Toolebuc Formation, Australia",
+        "Gearle Siltstone, Australia",
+        "Haycock Marl, Australia"
+      ],
+      "true_positive": 0,
+      "false_positive": 3,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.3578715324401855,
+      "approx_input_token_count": 6565,
+      "importance_scores": [
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Wech.pdf",
+      "ground_truth": "Taʻū Island, American Samoa, Wake Island",
+      "predicted_truth": [
+        "Taʻū Island, American Samoa",
+        "Wake Island, United States",
+        "Manuʻa Islands, American Samoa"
+      ],
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.9530045986175537,
+      "approx_input_token_count": 5924,
+      "importance_scores": [
+        10,
+        8,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Bortnikovaa.pdf",
+      "ground_truth": "Komsomolsk, Kemerovo, Russia, Berikul",
+      "predicted_truth": [
+        "Komsomolsk tailings impoundment, Russia",
+        "Berikul tailings, Russia"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 3.3212966918945312,
+      "approx_input_token_count": 10039,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Wang2.pdf",
+      "ground_truth": "North China Craton and the Yangtze Craton",
+      "predicted_truth": [
+        "Dahu, China",
+        "Danba, China",
+        "Jiapigou, China"
+      ],
+      "true_positive": 0,
+      "false_positive": 3,
+      "false_negative": 2,
+      "extraction_time_seconds": 3.436551809310913,
+      "approx_input_token_count": 3721,
+      "importance_scores": [
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Wang.pdf",
+      "ground_truth": "Yunwu Mountain Grassland National Nature Reserve, Guyuan City, Ningxia Hui Autonomous Region, China",
+      "predicted_truth": [
+        "Yunwu Mountain Grassland National Nature Reserve, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.6436848640441895,
+      "approx_input_token_count": 7294,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Rice.pdf",
+      "ground_truth": "Curraghinalt, Omagh, Northern Ireland",
+      "predicted_truth": [
+        "Curraghinalt, Northern Ireland",
+        "Tyrone Igneous Complex, Northern Ireland"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 6.39322829246521,
+      "approx_input_token_count": 17868,
+      "importance_scores": [
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Fassbender.pdf",
+      "ground_truth": "Estudo mundial",
+      "predicted_truth": [
+        "Juan de Fuca Ridge, United States",
+        "East Pacific Rise, United States",
+        "Galapagos spreading center, Ecuador",
+        "Pacific Antarctic Rise, Chile",
+        "Mid-Atlantic Ridge, Atlantic Ocean",
+        "South Indian Ridge, Indian Ocean",
+        "Ascension Island, United Kingdom",
+        "Iceland, Iceland",
+        "Hawaii, United States",
+        "Marquesas Archipelago, France",
+        "Lau basin, Fiji",
+        "Manus basin, Papua New Guinea",
+        "East Scotia Ridge, Antarctica",
+        "Mariana Trough, United States",
+        "New Hebrides arc-back arc, Vanuatu",
+        "Izu-Bonin, Japan",
+        "Fiji, Fiji",
+        "Tonga-Kermadec, New Zealand",
+        "Lesser Antilles volcanic arc, Saint Lucia",
+        "Okinawa Trough, Japan",
+        "Antarctic Peninsula, Antarctica",
+        "Bransfield Strait, Antarctica"
+      ],
+      "true_positive": 22,
+      "false_positive": 6,
+      "false_negative": 0,
+      "extraction_time_seconds": 56.51246690750122,
+      "approx_input_token_count": 26460,
+      "importance_scores": [
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Liang.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Shrubland, Global"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 1.699110984802246,
+      "approx_input_token_count": 3357,
+      "importance_scores": [
+        8
+      ]
+    },
+    {
+      "pdf_name": "Shao.pdf",
+      "ground_truth": "Lishui District, Nanjing City, Jiangsu Province of China",
+      "predicted_truth": [
+        "Lishui District, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.066791534423828,
+      "approx_input_token_count": 7485,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Siachoque.pdf",
+      "ground_truth": "Ibague / Neiva / Mocoa, Colombia",
+      "predicted_truth": [
+        "Paez Massif, Colombia",
+        "Sombrerillo Batholith, Colombia",
+        "Minas Pluton, Colombia",
+        "Mocoa Batholith, Colombia",
+        "Algeciras Massif, Colombia",
+        "Altamira Massif, Colombia"
+      ],
+      "true_positive": 1,
+      "false_positive": 5,
+      "false_negative": 2,
+      "extraction_time_seconds": 9.381831645965576,
+      "approx_input_token_count": 18725,
+      "importance_scores": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Pisello.pdf",
+      "ground_truth": "Santorini, Greece",
+      "predicted_truth": [
+        "Santorini Island, Greece",
+        "Akrotiri peninsula, Greece",
+        "old Megalochori quarry, Greece",
+        "Megalochori coast, Greece",
+        "Fira Quarry, Greece"
+      ],
+      "true_positive": 1,
+      "false_positive": 4,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.1218879222869873,
+      "approx_input_token_count": 7891,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Silva.pdf",
+      "ground_truth": "Broa,Barra Bonita, Salto Grande,Itupararanga, Igaratá,Atibainha, Rio Grande (Billings Complex)",
+      "predicted_truth": [
+        "Rio Grande, Brazil",
+        "Broa, Brazil"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 5,
+      "extraction_time_seconds": 4.123853921890259,
+      "approx_input_token_count": 10318,
+      "importance_scores": [
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Gaunt.pdf",
+      "ground_truth": "El Reventador volcano, Ecuador",
+      "predicted_truth": [
+        "El Reventador volcano, Ecuador"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 1.8513336181640625,
+      "approx_input_token_count": 7788,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Ardizzone.pdf",
+      "ground_truth": "Liguria (Italy); Capriolo and Corte mountain; Argentina valley, Molini di Triora village. The Frontè Mount",
+      "predicted_truth": [
+        "Liguria Region, Italy",
+        "Capriolo Mountain Catchment, Italy",
+        "Corte Mountain Catchment, Italy"
+      ],
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 3,
+      "extraction_time_seconds": 3.4637584686279297,
+      "approx_input_token_count": 9283,
+      "importance_scores": [
+        10,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Soto.pdf",
+      "ground_truth": "Chaitén, Los Lagos, Chile",
+      "predicted_truth": [
+        "Recoba Hill, Chile",
+        "Chaitén, Chile"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.883784294128418,
+      "approx_input_token_count": 6844,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Yu.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Loess Plateau of China, China",
+        "Paddy fields, Various",
+        "Rainfed uplands, Various",
+        "Irrigated uplands, Various"
+      ],
+      "true_positive": 0,
+      "false_positive": 4,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.652982473373413,
+      "approx_input_token_count": 2884,
+      "importance_scores": [
+        8,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Bubeck.pdf",
+      "ground_truth": "Forme, Province of L'Aquila, Italy, Magnola",
+      "predicted_truth": [
+        "Magnola Fault, Italy"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 2,
+      "extraction_time_seconds": 1.82368803024292,
+      "approx_input_token_count": 9729,
+      "importance_scores": [
+        8
+      ]
+    },
+    {
+      "pdf_name": "Wen.pdf",
+      "ground_truth": "Northeastern U.S, Northewestern U.S",
+      "predicted_truth": [
+        "Lemont, IL, United States"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 2,
+      "extraction_time_seconds": 1.6049153804779053,
+      "approx_input_token_count": 3281,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Jin.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "GIA Gem Instruments, United States",
+        "Paraíba tourmaline, Brazil",
+        "Australia, Australia",
+        "Thailand, Thailand",
+        "Cambodia, Cambodia",
+        "Nigeria, Nigeria",
+        "Ethiopia, Ethiopia",
+        "Sri Lanka, Sri Lanka",
+        "Myanmar, Myanmar",
+        "Madagascar, Madagascar",
+        "Kashmir, India"
+      ],
+      "true_positive": 0,
+      "false_positive": 11,
+      "false_negative": 0,
+      "extraction_time_seconds": 9.815215826034546,
+      "approx_input_token_count": 13080,
+      "importance_scores": [
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Zhang.pdf",
+      "ground_truth": "northern China",
+      "predicted_truth": [
+        "China, China",
+        "Tibetan Plateau, China",
+        "Northeast China, China",
+        "Taklamakan Desert, China",
+        "Gurbantunggut Desert, China",
+        "Badain Jaran Desert, China"
+      ],
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 1,
+      "extraction_time_seconds": 7.048595428466797,
+      "approx_input_token_count": 14040,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Zhang2.pdf",
+      "ground_truth": "Chengjiang fossil site in Yunnan, China",
+      "predicted_truth": [
+        "Chengjiang, China",
+        "Yunnan Key Laboratory for Palaeobiology, China",
+        "Chengjiang Fossil Museum, China"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.6315579414367676,
+      "approx_input_token_count": 8356,
+      "importance_scores": [
+        10,
+        8,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Clouard.pdf",
+      "ground_truth": "Lesser Antilles, Caribbean, La palma",
+      "predicted_truth": [
+        "Hunga Tonga Hunga Ha'apai, Tonga",
+        "Kick'em Jenny, Grenada",
+        "Saint Vincent, Saint Vincent and the Grenadines"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 2,
+      "extraction_time_seconds": 3.503718614578247,
+      "approx_input_token_count": 6795,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Liu.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Yunfu Fe deposit, China"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 1.6229677200317383,
+      "approx_input_token_count": 5165,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Fulton.pdf",
+      "ground_truth": "Japan (ao largo da costa NE)",
+      "predicted_truth": [
+        "Japan Trench, Japan"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.8506276607513428,
+      "approx_input_token_count": 3238,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Falasconi.pdf",
+      "ground_truth": "Vesuvio, Naples, Otaly",
+      "predicted_truth": [
+        "Piano delle Ginestre, Italy",
+        "Vesuvius, Italy",
+        "Santorini, Greece",
+        "Somma-Vesuvius, Italy",
+        "Avellino, Italy",
+        "Mount Somma, Italy"
+      ],
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 2,
+      "extraction_time_seconds": 8.956729650497437,
+      "approx_input_token_count": 17834,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Fischer.pdf",
+      "ground_truth": "Reykjanes, Iceland, Litli, Fagradalsfjall",
+      "predicted_truth": [
+        "Litli Hrútur, Iceland",
+        "Fagradalsfjall, Iceland"
+      ],
+      "true_positive": 2,
+      "false_positive": 0,
+      "false_negative": 2,
+      "extraction_time_seconds": 2.757422924041748,
+      "approx_input_token_count": 7478,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Lacassie.pdf",
+      "ground_truth": "Madre de Dios Island, Chile",
+      "predicted_truth": [
+        "Madre de Dios Archipelago, Chile",
+        "Diego de Almagro Archipelago, Chile",
+        "Desolación Island, Chile",
+        "Ramirez Island, Chile",
+        "Madre de Dios, Chile",
+        "Diego de Almagro, Chile"
+      ],
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 0,
+      "extraction_time_seconds": 7.7659080028533936,
+      "approx_input_token_count": 17536,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        7,
+        10,
+        10
+      ]
+    },
+    {
+      "pdf_name": "Davis.pdf",
+      "ground_truth": "sem localizações (é sobre Marte!)",
+      "predicted_truth": [
+        "Arabia Terra, Mars"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.6143219470977783,
+      "approx_input_token_count": 5042,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Deurer.pdf",
+      "ground_truth": "Hannover (zona a 30 km a NE)",
+      "predicted_truth": [
+        "Fuhrberger Feld aquifer (FFA), Germany"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 1.9018993377685547,
+      "approx_input_token_count": 10342,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Jones.pdf",
+      "ground_truth": "sem localizações",
+      "predicted_truth": [
+        "Py-A, Unknown",
+        "Cu-A, Unknown",
+        "Cu-B, Unknown",
+        "Cu-C, Unknown",
+        "Cu-D, Unknown",
+        "Po-A, Unknown"
+      ],
+      "true_positive": 0,
+      "false_positive": 6,
+      "false_negative": 0,
+      "extraction_time_seconds": 4.954426527023315,
+      "approx_input_token_count": 10234,
+      "importance_scores": [
+        9,
+        8,
+        8,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Fan.pdf",
+      "ground_truth": "Anshan, Benxi, China",
+      "predicted_truth": [
+        "Anshan-Benxi area, China",
+        "Gongchangling, China",
+        "Donggou, China",
+        "Jidong area, China",
+        "Luanping County, China",
+        "Fushun, China",
+        "Qingyuan, China"
+      ],
+      "true_positive": 2,
+      "false_positive": 5,
+      "false_negative": 1,
+      "extraction_time_seconds": 11.839693546295166,
+      "approx_input_token_count": 25219,
+      "importance_scores": [
+        10,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Shillito.pdf",
+      "ground_truth": "Kalbarri, Australia, Tumblagooda Sandstone",
+      "predicted_truth": [
+        "Tumblagooda Sandstone, Western Australia",
+        "Southern Carnarvon Basin, Western Australia",
+        "The Loop, Australia",
+        "Z-Bend, Australia",
+        "FA2, Australia",
+        "FA3, Australia"
+      ],
+      "true_positive": 1,
+      "false_positive": 5,
+      "false_negative": 1,
+      "extraction_time_seconds": 10.142598152160645,
+      "approx_input_token_count": 23249,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        7,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Jia.pdf",
+      "ground_truth": "sem localizações (amostras de coleções)",
+      "predicted_truth": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 0.3208131790161133,
+      "approx_input_token_count": 0,
+      "importance_scores": []
+    },
+    {
+      "pdf_name": "Arriagada.pdf",
+      "ground_truth": "Illapel Plutonic Complex,Maipo Orocline,Jurassic Intrusives",
+      "predicted_truth": [
+        "Central Andes, Chile",
+        "Pampean flat slab segment, Chile",
+        "Normal subduction segment, Chile",
+        "Illapel plutonic complex, Chile",
+        "Maipo Transition Zone, Chile",
+        "Illapel Plutonic Complex, Chile",
+        "Jurassic Intrusives, Chile",
+        "Paleocene Volcanics and Intrusives, Chile"
+      ],
+      "true_positive": 3,
+      "false_positive": 5,
+      "false_negative": 0,
+      "extraction_time_seconds": 7.997346878051758,
+      "approx_input_token_count": 13988,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        7,
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Alessandrino.pdf",
+      "ground_truth": "Ferrara Province, Gualdo,  Bando",
+      "predicted_truth": [
+        "Gualdo, Italy"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 2,
+      "extraction_time_seconds": 1.8251726627349854,
+      "approx_input_token_count": 4849,
+      "importance_scores": [
+        8
+      ]
+    },
+    {
+      "pdf_name": "Ahmed.pdf",
+      "ground_truth": "Amazon Basin; Xingu; Purus; Jutai; Ituí; Curuca; Putumayo; Nanay; Huallaga; Ucayali; Beni; Mamoré; Madre de Díos",
+      "predicted_truth": [
+        "Amazon Basin, Brazil",
+        "Mamoré River, Brazil",
+        "Beni River, Brazil",
+        "Madre de Díos River, Brazil",
+        "Xingu River, Brazil",
+        "Purus River, Brazil",
+        "Jutai River, Brazil",
+        "Ituí River, Brazil",
+        "Curuca River, Brazil",
+        "Putumayo River, Brazil",
+        "Nanay River, Brazil",
+        "Huallaga River, Brazil",
+        "Ucayali River, Brazil"
+      ],
+      "true_positive": 13,
+      "false_positive": 0,
+      "false_negative": 0,
+      "extraction_time_seconds": 5.732889890670776,
+      "approx_input_token_count": 3896,
+      "importance_scores": [
+        10,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Harris.pdf",
+      "ground_truth": "Marapi volcano, Sumatra, Indonesia",
+      "predicted_truth": [
+        "Marapi, Indonesia"
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "extraction_time_seconds": 1.1229536533355713,
+      "approx_input_token_count": 1967,
+      "importance_scores": [
+        10
+      ]
+    },
+    {
+      "pdf_name": "Herrera.pdf",
+      "ground_truth": "norte do chile",
+      "predicted_truth": [
+        "Tambillo Monzogranite, Chile",
+        "Cordón Lila, Chile"
+      ],
+      "true_positive": 0,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.4265828132629395,
+      "approx_input_token_count": 2561,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Brown.pdf",
+      "ground_truth": "Las Cañadas, Tenerife, Canarias, Montana Blanca",
+      "predicted_truth": [
+        "Lavas Negras, Spain"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 4,
+      "extraction_time_seconds": 1.957120656967163,
+      "approx_input_token_count": 3886,
+      "importance_scores": [
+        8
+      ]
+    },
+    {
+      "pdf_name": "Smithies.pdf",
+      "ground_truth": "Leonora / Kalgoorlie, SW Australia",
+      "predicted_truth": [
+        "Yilgarn craton, Australia",
+        "Narryer terrane, Australia"
+      ],
+      "true_positive": 0,
+      "false_positive": 2,
+      "false_negative": 1,
+      "extraction_time_seconds": 15.944451808929443,
+      "approx_input_token_count": 3405,
+      "importance_scores": [
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Corradetti.pdf",
+      "ground_truth": "Central Al-Hajar Mountains; Oman",
+      "predicted_truth": [
+        "Al-Hajar Mountains, Oman",
+        "Semail Ophiolite, Oman",
+        "Hawasina Basin, Oman"
+      ],
+      "true_positive": 1,
+      "false_positive": 2,
+      "false_negative": 0,
+      "extraction_time_seconds": 3.820321798324585,
+      "approx_input_token_count": 8164,
+      "importance_scores": [
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Palmer.pdf",
+      "ground_truth": "Montserrat / Guadeloupe, Caribbean Sea",
+      "predicted_truth": [
+        "Guadeloupe, Caribbean Sea",
+        "Basse-Terre, Guadeloupe",
+        "Montserrat, Caribbean Sea",
+        "Dominica, Caribbean Sea",
+        "Septentrional Chain, Guadeloupe"
+      ],
+      "true_positive": 2,
+      "false_positive": 3,
+      "false_negative": 0,
+      "extraction_time_seconds": 4.093293905258179,
+      "approx_input_token_count": 2782,
+      "importance_scores": [
+        9,
+        9,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "pdf_name": "Schweickert.pdf",
+      "ground_truth": "Lake Tahoe, USA",
+      "predicted_truth": [
+        "Lake Tahoe basin, United States",
+        "Emerald Bay, United States"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 1,
+      "extraction_time_seconds": 2.2182066440582275,
+      "approx_input_token_count": 2235,
+      "importance_scores": [
+        10,
+        8
+      ]
+    },
+    {
+      "pdf_name": "Auzemery.pdf",
+      "ground_truth": "Alps",
+      "predicted_truth": [
+        "Alps, Europe",
+        "Dinarides-Hellenides, Europe"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 0,
+      "extraction_time_seconds": 2.538670301437378,
+      "approx_input_token_count": 7857,
+      "importance_scores": [
+        10,
+        9
+      ]
+    },
+    {
+      "pdf_name": "Plouffe.pdf",
+      "ground_truth": "Mount Polley, Cariboo, British Columbia, Canada, Woodjam, Gibraltar",
+      "predicted_truth": [
+        "Highland Valley Copper, Canada"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 2,
+      "extraction_time_seconds": 8.003224849700928,
+      "approx_input_token_count": 23186,
+      "importance_scores": [
+        10
+      ]
+    }
+  ],
+  "summary": {
+    "total_papers_evaluated": 99,
+    "total_true_positives": 135,
+    "total_false_positives": 219,
+    "total_false_negatives": 106,
+    "total_extraction_time_seconds": 558.76,
+    "total_approx_input_tokens": 974755,
+    "average_extraction_time_per_paper_seconds": 5.64,
+    "average_approx_input_tokens_per_paper": 9846,
+    "total_gold": 241,
+    "precision": 0.3813559322033898,
+    "recall": 0.5601659751037344,
+    "F1": 0.453781512605042,
+    "note": "Minimally corrected version: records labelled 'sem localizações' were forced to TP=0 and FN=0; all predictions in those records were counted as FP."
+  }
+}
